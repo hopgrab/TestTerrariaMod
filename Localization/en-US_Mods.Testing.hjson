@@ -5,7 +5,12 @@ Items: {
 	}
 
 	aging_blade: {
-		DisplayName: aging_blade
+		DisplayName: Aging Blade
+		Tooltip: ""
+	}
+
+	flakeBlade: {
+		DisplayName: Flake Blade
 		Tooltip: ""
 	}
 }
