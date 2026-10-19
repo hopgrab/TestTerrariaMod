@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Remove="Content\Buffs\Negative\Bleed\BleedingDebuff.png" />
+	  <None Remove="Content\Items\Weapons\Melee\PreHardmode\AgingBlade\aging_blade.png" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Assets\" />
+	  <Folder Include="Content\Buffs\Positive\" />
+	  <Folder Include="Core\" />
+	</ItemGroup>
+
+	<!-- References -->
+
+</Project>

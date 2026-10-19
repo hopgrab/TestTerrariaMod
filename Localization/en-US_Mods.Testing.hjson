@@ -1,0 +1,20 @@
+Items: {
+	bat_sword: {
+		DisplayName: Bat Sword
+		Tooltip: Makes enemies bleed for 3 seconds and summons bats to fight for you.
+	}
+
+	aging_blade: {
+		DisplayName: aging_blade
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	BleedingDebuff: {
+		DisplayName: Bleeding Debuff
+		Description: Mods.Testing.Buffs.BleedingDebuff.Description
+	}
+}
+
+Projectiles.aging_blade_projectile.DisplayName: aging_blade_projectile
