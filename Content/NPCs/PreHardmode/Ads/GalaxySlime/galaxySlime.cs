@@ -5,6 +5,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader.Utilities;
 using Testing.Content.Items.Weapons.Melee.PreHardmode.flakeBlade;
+using Testing.Content.Items.Placeable.Banners;
 
 namespace Testing.Content.NPCs.PreHardmode.Ads.GalaxySlime
 {
@@ -31,8 +32,8 @@ namespace Testing.Content.NPCs.PreHardmode.Ads.GalaxySlime
             NPC.knockBackResist = -0.15f;
             AIType = NPCID.BlueSlime;
             AnimationType= NPCID.BlueSlime;
-            Banner = Item.NPCtoBanner(NPCID.BlueSlime); //placeholder need to create new banner
-            BannerItem = Item.BannerToItem(Banner);
+            Banner = Type;
+            BannerItem = ModContent.ItemType<galaxySlimeBanner>();
         }
         
         public override void ModifyNPCLoot(NPCLoot npcLoot)

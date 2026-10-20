@@ -13,6 +13,11 @@ Items: {
 		DisplayName: Flake Blade
 		Tooltip: ""
 	}
+
+	galaxySlimeBanner: {
+		DisplayName: Galaxy Slime Banner
+		Tooltip: ""
+	}
 }
 
 Buffs: {
