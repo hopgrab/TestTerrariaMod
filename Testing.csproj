@@ -10,6 +10,7 @@
 	<ItemGroup>
 	  <None Remove="Content\Buffs\Negative\Bleed\BleedingDebuff.png" />
 	  <None Remove="Content\Items\Placeable\Banners\galaxySlimeBanner.png" />
+	  <None Remove="Content\Items\Tools\PreHardmode\meteorDrill.png" />
 	  <None Remove="Content\Items\Tools\PreHardmode\obsidianAxe.png" />
 	  <None Remove="Content\Items\Weapons\Melee\PreHardmode\AgingBlade\aging_blade.png" />
 	  <None Remove="Content\Items\Weapons\Melee\PreHardmode\flakeBlade\flakeblade.png" />

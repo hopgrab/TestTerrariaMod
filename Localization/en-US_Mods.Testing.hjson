@@ -21,6 +21,11 @@ Items: {
 
 	obsidianAxe: {
 		DisplayName: Obsidian Axe
+		Tooltip: "Can mine Hellstone"
+	}
+
+	meteorDrill: {
+		DisplayName: Meteor Drill
 		Tooltip: ""
 	}
 }
@@ -32,5 +37,9 @@ Buffs: {
 	}
 }
 
-Projectiles.aging_blade_projectile.DisplayName: aging_blade_projectile
+Projectiles: {
+	aging_blade_projectile.DisplayName: aging_blade_projectile
+	meteorDrillProjectile.DisplayName: meteor Drill Projectile
+}
+
 NPCs.galaxySlime.DisplayName: Galaxy Slime

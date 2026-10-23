@@ -42,5 +42,9 @@ namespace Testing.Content.Items.Tools.PreHardmode
                 .AddTile(TileID.DemonAltar)
                 .Register();
         }
+        public override void Load()
+        {
+            Mod.AddContent(new DrillProjectile<meteorDrill>());
+        }
     }
 }
