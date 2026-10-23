@@ -18,6 +18,11 @@ Items: {
 		DisplayName: Galaxy Slime Banner
 		Tooltip: ""
 	}
+
+	obsidianAxe: {
+		DisplayName: Obsidian Axe
+		Tooltip: ""
+	}
 }
 
 Buffs: {
