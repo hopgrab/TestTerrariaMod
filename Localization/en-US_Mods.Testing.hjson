@@ -21,11 +21,16 @@ Items: {
 
 	obsidianAxe: {
 		DisplayName: Obsidian Axe
-		Tooltip: "Can mine Hellstone"
+		Tooltip: Can mine Hellstone
 	}
 
 	meteorDrill: {
 		DisplayName: Meteor Drill
+		Tooltip: ""
+	}
+
+	fireIceBow: {
+		DisplayName: Fire Ice Bow
 		Tooltip: ""
 	}
 }

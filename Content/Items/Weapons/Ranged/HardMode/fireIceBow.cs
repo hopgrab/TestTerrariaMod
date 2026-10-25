@@ -3,11 +3,12 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Testing.Content.Items.Weapons.Ranged.PreHardmode
+namespace Testing.Content.Items.Weapons.Ranged.HardMode
 {
     public class fireIceBow : ModItem
     {
-        public override void SetDefaults() {
+        public override void SetDefaults()
+        {
             Item.Size = new Vector2(24, 62);
             Item.rare = ItemRarityID.Pink;
             Item.useTime = 14;

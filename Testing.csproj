@@ -14,12 +14,14 @@
 	  <None Remove="Content\Items\Tools\PreHardmode\obsidianAxe.png" />
 	  <None Remove="Content\Items\Weapons\Melee\PreHardmode\AgingBlade\aging_blade.png" />
 	  <None Remove="Content\Items\Weapons\Melee\PreHardmode\flakeBlade\flakeblade.png" />
+	  <None Remove="Content\Items\Weapons\Ranged\PreHardmode\fireIceBow.png" />
 	  <None Remove="Content\NPCs\PreHardmode\Ads\GalaxySlime\galaxySlime.png" />
 	  <None Remove="Content\Tiles\Banners\EnemyBanner.png" />
 	</ItemGroup>
 	<ItemGroup>
 	  <Folder Include="Assets\" />
 	  <Folder Include="Content\Buffs\Positive\" />
+	  <Folder Include="Content\Items\Weapons\Ranged\PreHardmode\" />
 	  <Folder Include="Content\NPCs\PreHardmode\Boss\" />
 	  <Folder Include="Core\" />
 	</ItemGroup>
