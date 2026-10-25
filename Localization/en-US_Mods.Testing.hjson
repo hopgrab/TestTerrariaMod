@@ -31,7 +31,7 @@ Items: {
 
 	fireIceBow: {
 		DisplayName: Fire Ice Bow
-		Tooltip: ""
+		Tooltip: "Replaces Wooden Arrows with Elemental Arrows"
 	}
 }
 
@@ -45,6 +45,7 @@ Buffs: {
 Projectiles: {
 	aging_blade_projectile.DisplayName: aging_blade_projectile
 	meteorDrillProjectile.DisplayName: meteor Drill Projectile
+	fireIceProjectile.DisplayName: fire Ice Projectile
 }
 
 NPCs.galaxySlime.DisplayName: Galaxy Slime

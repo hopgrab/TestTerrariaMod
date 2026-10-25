@@ -1,12 +1,15 @@
 ﻿using Microsoft.Xna.Framework;
 using Terraria;
+using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
+using Testing.Content.Projectiles.Arrows;
 
 namespace Testing.Content.Items.Weapons.Ranged.HardMode
 {
     public class fireIceBow : ModItem
     {
+        private int nextProjectile = 0;
         public override void SetDefaults()
         {
             Item.Size = new Vector2(24, 62);
@@ -24,7 +27,7 @@ namespace Testing.Content.Items.Weapons.Ranged.HardMode
             Item.noMelee = true;
 
             Item.shootSpeed = 10f;
-            Item.shoot = AmmoID.Arrow;
+            Item.shoot = ModContent.ProjectileType<fireIceProjectile>();
             Item.useAmmo = AmmoID.Arrow;
         }
         public override void AddRecipes()
@@ -34,6 +37,15 @@ namespace Testing.Content.Items.Weapons.Ranged.HardMode
                 .AddIngredient(ItemID.HellwingBow, 1)
                 .AddTile(TileID.MythrilAnvil)
                 .Register();
+        }
+        public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        {
+            if (type == ProjectileID.WoodenArrowFriendly) {
+                Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<fireIceProjectile>(), damage, knockback, player.whoAmI, nextProjectile);
+                nextProjectile = (nextProjectile + 1) % 3;
+                return false;
+            }
+            return true;
         }
     }
 }
