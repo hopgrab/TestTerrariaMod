@@ -22,7 +22,10 @@ namespace Testing.Content.Items.Placeable.PreHardmode
         }
         public override void AddRecipes()
         {
-            base.AddRecipes();
+            CreateRecipe()
+                .AddIngredient<bloodOre>(4)
+                .AddTile(TileID.Furnaces)
+                .Register();
         }
     }
 }

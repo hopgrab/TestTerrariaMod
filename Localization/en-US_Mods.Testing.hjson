@@ -31,7 +31,17 @@ Items: {
 
 	fireIceBow: {
 		DisplayName: Fire Ice Bow
-		Tooltip: "Replaces Wooden Arrows with Elemental Arrows"
+		Tooltip: Replaces Wooden Arrows with Elemental Arrows
+	}
+
+	bloodBar: {
+		DisplayName: blood Bar
+		Tooltip: ""
+	}
+
+	bloodOre: {
+		DisplayName: blood Ore
+		Tooltip: ""
 	}
 }
 
@@ -49,3 +59,9 @@ Projectiles: {
 }
 
 NPCs.galaxySlime.DisplayName: Galaxy Slime
+Tiles.bloodOre.MapEntry: blood Ore
+
+WorldGen: {
+	bloodOrePassMessage: Mods.Testing.WorldGen.bloodOrePassMessage
+	blessedWithBloodOreMessage: Mods.Testing.WorldGen.blessedWithBloodOreMessage
+}
