@@ -13,9 +13,10 @@ namespace Testing.Content.Tiles.PreHardmode
         public override void SetStaticDefaults()
         {
             Main.tileShine[Type] = 1100;
+            Main.tileSolid[Type] = true;
             Main.tileSolidTop[Type] = true;
             Main.tileFrameImportant[Type] = true;
-            Main.tileNoAttach[Type] = true;
+            //Main.tileNoAttach[Type] = true;
 
             TileObjectData.newTile.CopyFrom(TileObjectData.Style1x1);
             TileObjectData.newTile.StyleHorizontal = true;
@@ -26,7 +27,7 @@ namespace Testing.Content.Tiles.PreHardmode
             AddMapEntry(new Color(79, 31, 31), Language.GetText("MapObject.BloodBar"));
         }
         public override bool TileFrame(int i, int j, ref bool resetFrame, ref bool noBreak)
-        { 
+        {
             if (!WorldGen.SolidTileAllowBottomSlope(i, j + 1))
             {
                 WorldGen.KillTile(i, j);

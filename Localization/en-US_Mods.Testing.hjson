@@ -35,12 +35,22 @@ Items: {
 	}
 
 	bloodBar: {
-		DisplayName: blood Bar
+		DisplayName: Blood Bar
 		Tooltip: ""
 	}
 
 	bloodOre: {
-		DisplayName: blood Ore
+		DisplayName: Blood Ore
+		Tooltip: ""
+	}
+
+	bloodAxe: {
+		DisplayName: Blood Axe
+		Tooltip: ""
+	}
+
+	bloodPick: {
+		DisplayName: Blood Pickaxe
 		Tooltip: ""
 	}
 }
