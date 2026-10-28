@@ -4,6 +4,7 @@ using Terraria.ModLoader;
 using Terraria.ID;
 using Terraria.ObjectData;
 using Terraria.Localization;
+using System.Transactions;
 
 namespace Testing.Content.Tiles.PreHardmode
 {
@@ -14,6 +15,7 @@ namespace Testing.Content.Tiles.PreHardmode
             Main.tileShine[Type] = 1100;
             Main.tileSolidTop[Type] = true;
             Main.tileFrameImportant[Type] = true;
+            Main.tileNoAttach[Type] = true;
 
             TileObjectData.newTile.CopyFrom(TileObjectData.Style1x1);
             TileObjectData.newTile.StyleHorizontal = true;
@@ -21,7 +23,7 @@ namespace Testing.Content.Tiles.PreHardmode
             TileObjectData.addTile(Type);
 
             VanillaFallbackOnModDeletion = TileID.MetalBars;
-            AddMapEntry(new Color(165, 0, 0), Language.GetText("MapObject.MetalBar"));
+            AddMapEntry(new Color(79, 31, 31), Language.GetText("MapObject.BloodBar"));
         }
         public override bool TileFrame(int i, int j, ref bool resetFrame, ref bool noBreak)
         { 
