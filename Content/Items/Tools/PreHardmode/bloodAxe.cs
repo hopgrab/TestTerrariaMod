@@ -2,6 +2,7 @@
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
+using Testing.Content.Buffs.Negative.Bleed;
 using Testing.Content.Items.Placeable.PreHardmode;
 
 
@@ -32,6 +33,10 @@ namespace Testing.Content.Items.Tools.PreHardmode
                 .AddIngredient<bloodBar>(15)
                 .AddTile(TileID.Anvils)
                 .Register();
+        }
+        public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<BleedingDebuff>(), 60);
         }
     }
 }
