@@ -36,22 +36,27 @@ Items: {
 
 	bloodBar: {
 		DisplayName: Blood Bar
-		Tooltip: ""
+		Tooltip: "Bar infused with Blood"
 	}
 
 	bloodOre: {
 		DisplayName: Blood Ore
-		Tooltip: ""
+		Tooltip: "Concentrated blood"
 	}
 
 	bloodAxe: {
 		DisplayName: Blood Axe
-		Tooltip: ""
+		Tooltip: "Hitting enemies causes a bit of bleeding"
 	}
 
 	bloodPick: {
 		DisplayName: Blood Pickaxe
-		Tooltip: ""
+		Tooltip: "Hitting enemies causes a bit of bleeding"
+	}
+
+	bloodSword: {
+		DisplayName: Blood Sword
+		Tooltip: "Hitting enemies causes them to bleed"
 	}
 }
 
